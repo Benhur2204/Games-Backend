@@ -13,7 +13,7 @@ if (isProduction) {
   pool = new Pool({
     user: 'postgres',
     host: 'localhost',
-    database: 'eshop',
+    database: 'consoles e games',
     password: 'postgres',
     port: 5432
   })
